@@ -53,7 +53,7 @@ To be direct about the Firebase point above: to show you a notification like "yo
 
 ## Server logs
 
-Our server logs each request it receives, including the IP address it came from, for security and troubleshooting. These logs are deleted after 14 days. We don't run a separate web-server access log.
+Our server logs each request it receives, including the IP address it came from, for security and troubleshooting. These logs record the address that was requested, which for invite links includes the invite code. They are deleted after 14 days, like all request logs. We don't run a separate web-server access log.
 
 ## Reporting an issue
 
@@ -74,7 +74,7 @@ To be honest about the gaps: we don't yet have an automatic cleanup process for 
 
 ## Sharing a list
 
-Calluna lets two people share a single shopping list. Once you invite someone or accept an invite, both people can see the list's contents, and either person can invite, leave, or remove the other at any time. There's no owner — both partners have equal control.
+Calluna lets two people share a single shopping list. Once you invite someone or accept an invite, both people can see the list's contents, and either person can invite, leave, or remove the other at any time. Neither of you has special powers over the other. Behind the scenes the list is recorded under the person who created it, but that changes nothing about what each of you can do. If either of you leaves, the list stays with the person who remains.
 
 The app also stores your partner's display name and email address on your device, so it can show you who you're sharing the list with. This local data is excluded from device backups, and is removed if you uninstall the app.
 
@@ -88,7 +88,7 @@ You can invite someone who doesn't have an account yet by sharing an invite link
 
 **What a code reveals.** Anyone holding a code can see, without signing in, the first name from the inviter's display name (if they set one) and the name of the list, plus the code's expiry date. Nothing else is shown, such as email addresses or other members. Treat a code like a key to your list: whoever uses it first joins.
 
-**Google Play install referrer.** When someone installs Calluna from your invite link, Google Play passes the link's referrer to the app. When Calluna is installed from Google Play, the app reads the referrer once on first launch (if Play doesn't answer, it tries again on a later launch). It looks only for an invite code. If there is one, the app sends that code to our server to look up the invite. Nothing else from the referrer is used or stored, and the app does not write the code to its log.
+**Google Play install referrer.** When someone installs Calluna from your invite link, Google Play passes the link's referrer to the app. When Calluna is installed from Google Play, the app reads the referrer once on first launch (if Play doesn't answer, it tries again on a later launch). It looks only for an invite code. If there is one, the app sends that code to our server to look up the invite. Nothing else from the referrer is used or stored, and the app does not write the code to its own log.
 
 **Sharing an invite.** When you share an invite, the message goes through the app you pick (WhatsApp, SMS, Quick Share, and so on). Those apps handle the message under their own policies, not ours.
 
