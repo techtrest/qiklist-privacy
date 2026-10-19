@@ -1,5 +1,5 @@
 # Calluna Privacy Policy
-Last updated: September 23, 2026
+Last updated: October 19, 2026
 
 ## In short
 
@@ -15,7 +15,8 @@ To use Calluna's account and sharing features, we collect:
 - Your email address, and either a securely hashed password, or — if you sign in with Google — the email and name Google gives us instead of a password
 - An optional display name
 - The contents of your shopping lists: item names, categories, and quantities
-- Invites between accounts: if you invite someone to share a list, or accept an invite, we record the invitation linking your account to theirs. Invites only work between two people who already have a Calluna account.
+- Invites between accounts: if you invite someone who already has a Calluna account, or accept such an invite, we record the invitation linking your account to theirs.
+- Invite codes: if you share an invite link or code, we store the code with your account, the list it is for, and its dates (see "Invite codes" below).
 - A push notification token, used to deliver notifications to your device
 - A Firebase installation ID — a device identifier that Google's push notification service assigns automatically (see "Service providers" below)
 
@@ -24,6 +25,8 @@ To use Calluna's account and sharing features, we collect:
 You can use Calluna without creating an account. In that case, your list data stays entirely on your device and is never sent to our servers.
 
 One caveat: when the app starts, it asks Google's Firebase service for a push-notification token, regardless of whether you're signed in. This means Google's Firebase Installations service registers that your device exists, even if you never create a Calluna account or turn on notifications. No list content or personal information is included in this request.
+
+If you install Calluna from an invite link, the app also contacts our server before you sign in, to look up the invite (see "Invite codes" below). That request carries only the invite code, and our server sees your IP address like any other request.
 
 ## Where your data is stored, and how it's protected
 
@@ -58,7 +61,7 @@ If you use "Report an issue" in the app, it opens your own mail app with a messa
 
 ## Legal basis for processing (GDPR)
 
-- **Creating an account, syncing your lists, sharing a list, and sending you notifications:** necessary to perform our contract with you — providing the app's features.
+- **Creating an account, syncing your lists, sharing a list (including by invite code), and sending you notifications:** necessary to perform our contract with you — providing the app's features.
 - **Server logs and other security measures:** our legitimate interest in keeping the service running and secure.
 
 ## How long we keep your data
@@ -67,7 +70,7 @@ If you use "Report an issue" in the app, it opens your own mail app with a messa
 - **Backups:** up to 8 days.
 - **Server logs:** 14 days.
 
-To be honest about the gaps: we don't yet have an automatic cleanup process for pending invites that are never accepted or declined, or for accounts that never verify their email address. These can persist longer than they ideally should.
+To be honest about the gaps: we don't yet have an automatic cleanup process for pending invites that are never accepted or declined, for invite codes that expire or are used, or for accounts that never verify their email address. These can persist longer than they ideally should.
 
 ## Sharing a list
 
@@ -75,11 +78,27 @@ Calluna lets two people share a single shopping list. Once you invite someone or
 
 The app also stores your partner's display name and email address on your device, so it can show you who you're sharing the list with. This local data is excluded from device backups, and is removed if you uninstall the app.
 
+## Invite codes
+
+You can invite someone who doesn't have an account yet by sharing an invite link and code from the app.
+
+**What we store.** For each code, our server stores the code itself, your account, the list it is for, when it was created, and when it expires (14 days after creation). Each code works once. When someone uses it, we also record when and which account used it.
+
+**When a code stops working.** A code stops working when it is used, when its 14 days are up, or when the person who created it is no longer on the list. Expired and used codes are not deleted automatically (see "How long we keep your data"). They are deleted when you delete your account, or when the list they belong to is deleted.
+
+**What a code reveals.** Anyone holding a code can see, without signing in, the first name from the inviter's display name (if they set one) and the name of the list, plus the code's expiry date. Nothing else is shown, such as email addresses or other members. Treat a code like a key to your list: whoever uses it first joins.
+
+**Google Play install referrer.** When someone installs Calluna from your invite link, Google Play passes the link's referrer to the app. When Calluna is installed from Google Play, the app reads the referrer once on first launch (if Play doesn't answer, it tries again on a later launch). It looks only for an invite code. If there is one, the app sends that code to our server to look up the invite. Nothing else from the referrer is used or stored, and the app does not write the code to its log.
+
+**Sharing an invite.** When you share an invite, the message goes through the app you pick (WhatsApp, SMS, Quick Share, and so on). Those apps handle the message under their own policies, not ours.
+
+On the invited person's device, the code is kept until they join, the invite turns out to be unusable, or they remove the app. It is excluded from device backups.
+
 ## Deleting your account
 
 You can permanently delete your account and its data at any time, in the app: open the menu → Account → Delete account. You can also ask us to delete your account by emailing techtrest@pm.me.
 
-Deleting your account is immediate. If you were sharing a list with a partner, the list and its contents stay available to them — only your own account and your membership in that list are removed. Your data is excluded from backups going forward right away, and fully purged from existing backups within 8 days.
+Deleting your account is immediate. It also deletes the invite codes you created or used. If you were sharing a list with a partner, the list and its contents stay available to them — only your own account and your membership in that list are removed. Your data is excluded from backups going forward right away, and fully purged from existing backups within 8 days.
 
 If you used Calluna without ever creating an account, uninstalling the app removes all your data, since nothing was sent to our servers (see the caveat above about Firebase).
 
