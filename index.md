@@ -1,5 +1,5 @@
 # Calluna Privacy Policy
-Last updated: October 19, 2026
+Last updated: November 22, 2026
 
 ## In short
 
@@ -12,7 +12,7 @@ Calluna (formerly Qiklist) is developed by Oliver Fricke, an independent develop
 ## What we collect
 
 To use Calluna's account and sharing features, we collect:
-- Your email address, and either a securely hashed password, or — if you sign in with Google — the email and name Google gives us instead of a password
+- Your email address, and either a securely hashed password, or — if you sign in with Google — the email and name Google gives us instead of a password, plus your Google account ID (the identifier Google assigns to your Google account), so that later Google sign-ins reach the same Calluna account. It is deleted with your account.
 - An optional display name
 - The contents of your shopping lists: item names, categories, and quantities
 - Invites between accounts: if you invite someone who already has a Calluna account, or accept such an invite, we record the invitation linking your account to theirs.
@@ -50,6 +50,8 @@ We use a small number of outside services to run Calluna. Here's what each one r
 Hetzner is based in the EU, so no international transfer safeguard is needed there. Google is US-based; where personal data leaves the EU, we rely on the EU–US Data Privacy Framework or Standard Contractual Clauses. Resend, our email provider, is also a US company and stores email data in the United States regardless of where it's sent from — this transfer is covered by the EU–US Data Privacy Framework (Resend is certified) and the Standard Contractual Clauses in Resend's data processing agreement.
 
 To be direct about the Firebase point above: to show you a notification like "your partner added milk," we currently have to send the item name itself through Google's servers as part of the message. As of this policy, that's how notifications work.
+
+**Voice input.** The microphone button opens your phone's own speech-recognition dialog, which on most Android phones is Google's. Calluna doesn't ask for microphone permission and never receives your audio: it gets back only the recognized text, which it handles exactly like text you type. The speech recognition itself is Google's service (or your phone's speech provider's), under its own terms, not ours.
 
 ## Server logs
 
