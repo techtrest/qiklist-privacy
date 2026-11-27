@@ -1,5 +1,5 @@
 # Calluna Privacy Policy
-Last updated: November 22, 2026
+Last updated: November 27, 2026
 
 ## In short
 
@@ -52,6 +52,8 @@ Hetzner is based in the EU, so no international transfer safeguard is needed the
 To be direct about the Firebase point above: to show you a notification like "your partner added milk," we currently have to send the item name itself through Google's servers as part of the message. As of this policy, that's how notifications work.
 
 **Voice input.** The microphone button opens your phone's own speech-recognition dialog, which on most Android phones is Google's. Calluna doesn't ask for microphone permission and never receives your audio: it gets back only the recognized text, which it handles exactly like text you type. The speech recognition itself is Google's service (or your phone's speech provider's), under its own terms, not ours.
+
+**Rating prompt.** If Calluna asks you to rate it, the rating window is Google Play's own: your rating and review go to Google, not to us.
 
 ## Server logs
 
@@ -112,7 +114,7 @@ You can export a full copy of your shopping list at any time, in JSON or CSV for
 
 - We do not show ads.
 - We do not sell your data, ever.
-- We do not use analytics or advertising SDKs.
+- We do not use analytics or advertising SDKs. 'No tracking' means Calluna contains no analytics, advertising or tracking tools (none of the trackers on Exodus Privacy's list), and we don't build profiles of you.
 - We do not use any AI features today. If we introduce one — for example, recipe parsing — we'll update this policy first, mark the feature clearly as AI-powered in the app, and send only the minimum data necessary to our AI provider to process your request.
 
 ## Your rights
